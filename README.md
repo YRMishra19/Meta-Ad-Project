@@ -63,3 +63,5 @@ Project Files
 
 Project Outcome
 This project demonstrates the ability to analyze marketing campaign performance, identify funnel inefficiencies, and provide actionable, business-focused insights using data visualization tools.
+
+## 📷 Dashboard Preview
